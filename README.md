@@ -1,6 +1,6 @@
 ### Hey, I'm Maady
 
-third-year CS student from Madurai. been writing Python since school.  
+fourth-year CS student from Madurai. been writing Python since school.  
 daily driver: Arch Linux · Hyprland · Neovim. no tutorials, just docs.
 
 ---
